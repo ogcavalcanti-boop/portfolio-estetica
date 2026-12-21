@@ -147,3 +147,25 @@ Confirmar o fluxo de desenvolvimento e, em seguida, iniciar a configuração té
 3. Receber nome, identidade visual e informações reais da profissional.
 4. Configurar WhatsApp, Instagram, localização, serviços e fotos autorizadas.
 5. Fazer novo deploy e validar os links de agendamento.
+
+
+## 13. Redesign minimalista escuro e foco em estética facial — 2026-12-21
+### Alterações realizadas
+- Redesenhado `src/App.tsx` com layout mais minimalista, navegação simplificada e seções focadas em tratamentos estéticos.
+- Atualizado `src/index.css` com base carvão/preto, tipografia clara e detalhes em taupe/bronze.
+- Atualizado `src/data/site.ts` com conteúdo provisório para:
+  - Preenchimento labial.
+  - Toxina botulínica.
+  - Bioestimuladores de colágeno.
+  - Skinbooster.
+  - Preenchimento facial.
+  - Limpeza de pele.
+- Atualizados título e metadados em `index.html`.
+- Removida a seção de depoimentos fictícios. Não há avaliações inventadas.
+- Mantidas imagens de banco como referências ilustrativas temporárias; ainda não representam trabalhos reais da cliente.
+- Textos descrevem os procedimentos de forma geral e indicam avaliação individual, sem promessas de resultados.
+
+### Estado
+- Alterações commitadas no GitHub.
+- Cloudflare Pages está conectado à branch `main`; a nova publicação deve ser disparada automaticamente após os commits.
+- Ainda falta confirmar o deployment mais recente e revisar visualmente a versão publicada.
