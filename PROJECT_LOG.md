@@ -112,3 +112,38 @@ Confirmar o fluxo de desenvolvimento e, em seguida, iniciar a configuração té
 2. Definir a forma de visualizar/testar o site sem VS Code (por exemplo, GitHub Codespaces ou deploy de prévia).
 3. Configurar Cloudflare Pages quando houver autorização/necessidade de publicação.
 4. Coletar identidade visual, nome, serviços e contatos reais para personalização.
+
+
+## 12. Publicação inicial no Cloudflare Pages — 2026-12-21
+### Configuração criada
+- Projeto Cloudflare Pages: `portfolio-estetica`.
+- ID do projeto: `2be6a34f-062f-4e52-b256-ae66563918d1`.
+- Repositório de origem: `ogcavalcanti-boop/portfolio-estetica`.
+- Branch de produção: `main`.
+- Build command: `npm run build`.
+- Output directory: `dist`.
+- Deploy hook criado para a branch `main`, usado para disparar a primeira publicação.
+
+### Publicação confirmada
+- Deployment: `c276b64e-49cb-4651-a476-69e97143416b`.
+- Commit publicado: `d1ea1183b80a0dcdc4d0e3de414a03324fd6150c`.
+- Instalação de dependências: concluída.
+- `npm run build`: concluído com sucesso (TypeScript + Vite).
+- Upload dos assets: concluído.
+- Status final reportado pelo Cloudflare: `Success: Your site was deployed!`.
+- URL do deployment: https://c276b64e.portfolio-estetica.pages.dev
+- Domínio principal do projeto: https://portfolio-estetica.pages.dev
+
+### Limitações conhecidas da versão publicada
+- Nome e identidade visual ainda são placeholders.
+- Textos, serviços e imagens ainda são demonstrativos.
+- WhatsApp ainda não foi configurado com o número real.
+- Galeria e depoimentos reais dependem de materiais autorizados da cliente.
+- A publicação confirma build e deploy; a inspeção visual detalhada em navegador ainda está pendente.
+
+### Próximas etapas
+1. Abrir e revisar visualmente o site publicado em desktop e celular.
+2. Corrigir qualquer detalhe visual ou funcional identificado.
+3. Receber nome, identidade visual e informações reais da profissional.
+4. Configurar WhatsApp, Instagram, localização, serviços e fotos autorizadas.
+5. Fazer novo deploy e validar os links de agendamento.
