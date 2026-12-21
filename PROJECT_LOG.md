@@ -193,3 +193,22 @@ Confirmar o fluxo de desenvolvimento e, em seguida, iniciar a configuração té
 2. Corrigir eventuais problemas de layout, imagens ou navegação.
 3. Substituir placeholders pelos dados e materiais reais da cliente.
 4. Testar o fluxo de WhatsApp após inserir o número correto.
+
+
+## 15. Redesign da seção de tratamentos — 2026-12-21
+### Solicitação
+- O usuário não gostou da grade de seis cartões em duas colunas e apontou preocupação com a adaptação para celular.
+- Manter a seção explicativa dos tratamentos, mas apresentar o conteúdo de outra forma.
+
+### Alterações realizadas
+- Removida a grade de cartões grandes com bordas e setas no topo.
+- Criada uma lista editorial vertical com uma linha por tratamento.
+- Cada linha organiza número, nome, explicação e link de consulta em uma hierarquia mais leve.
+- Em telas pequenas, o layout reorganiza cada item em blocos empilhados, mantendo número, título, descrição e ação legíveis sem colunas comprimidas.
+- Mantidos os seis tratamentos e suas descrições já existentes.
+- Adicionada uma observação de que a escolha do procedimento depende de avaliação individual.
+
+### Validação
+- Alterações enviadas ao GitHub.
+- Aguardar/consultar o deployment do Cloudflare Pages antes de afirmar que a nova versão está publicada.
+- A revisão visual em celular e desktop ainda precisa ser feita.
