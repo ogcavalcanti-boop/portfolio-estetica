@@ -87,21 +87,19 @@ function App() {
             </div>
             <p className="max-w-[330px] text-sm leading-7 text-white/45">Conheça possibilidades de cuidado estético facial. Os procedimentos e indicações são definidos após avaliação individual.</p>
           </div>
-          <div className="mt-14 grid gap-px border border-white/10 bg-white/10 sm:grid-cols-2">
+          <div className="treatment-list mt-14">
             {site.services.map((service) => (
-              <article key={service.number} className="service-card group bg-[#111110]">
-                <div className="flex items-start justify-between">
-                  <span className="service-number">{service.number}</span>
-                  <ArrowUpRight size={19} className="text-white/35 transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#c2a48d]" />
-                </div>
-                <div className="mt-12">
-                  <h3 className="font-display text-3xl tracking-tight sm:text-4xl">{service.name}</h3>
-                  <p className="mt-4 max-w-[420px] text-sm leading-7 text-white/50">{service.description}</p>
-                  <a href={bookingUrl()} target="_blank" rel="noreferrer" className="service-link mt-8">Saiba mais <ArrowRight size={14} /></a>
-                </div>
+              <article key={service.number} className="treatment-row">
+                <span className="service-number treatment-index">{service.number}</span>
+                <h3 className="treatment-name">{service.name}</h3>
+                <p className="treatment-description">{service.description}</p>
+                <a href={bookingUrl()} target="_blank" rel="noreferrer" className="treatment-action" aria-label={`Consultar sobre ${service.name}`}>
+                  <span>Consultar</span><ArrowUpRight size={16} />
+                </a>
               </article>
             ))}
           </div>
+          <p className="treatment-note">A escolha de qualquer procedimento começa com uma avaliação individual e uma conversa sobre suas necessidades.</p>
         </section>
 
         <section id="filosofia" className="border-y border-white/[0.07] bg-[#1a1918]">
