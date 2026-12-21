@@ -169,3 +169,27 @@ Confirmar o fluxo de desenvolvimento e, em seguida, iniciar a configuração té
 - Alterações commitadas no GitHub.
 - Cloudflare Pages está conectado à branch `main`; a nova publicação deve ser disparada automaticamente após os commits.
 - Ainda falta confirmar o deployment mais recente e revisar visualmente a versão publicada.
+
+
+## 14. Confirmação do novo deploy — 2026-12-21
+### Publicação mais recente verificada
+- Deployment: `a8c3e712-6555-4489-9369-5f52e8749224`.
+- Commit publicado: `5c64cd83feca45f48520a23a9cae5560991bd14f`.
+- Ambiente: `production`.
+- Etapa final: `deploy`.
+- Status final: `success`.
+- URL do deployment: https://a8c3e712.portfolio-estetica.pages.dev
+- Domínio principal: https://portfolio-estetica.pages.dev
+
+### Situação atual
+- O redesign minimalista escuro foi publicado com sucesso.
+- O build e o deploy mais recente foram concluídos segundo o estado retornado pelo Cloudflare Pages.
+- A inspeção visual manual do site em desktop e celular ainda não foi realizada nesta etapa.
+- Permanecem pendentes os dados reais da cliente: nome/marca, identidade visual, WhatsApp, Instagram, localização e fotografias próprias autorizadas.
+- O conteúdo e as imagens atuais continuam provisórios; não considerar o site finalizado para entrega à cliente até receber e inserir os materiais reais e validar os links.
+
+### Próximas ações
+1. Revisar visualmente o domínio principal em desktop e celular.
+2. Corrigir eventuais problemas de layout, imagens ou navegação.
+3. Substituir placeholders pelos dados e materiais reais da cliente.
+4. Testar o fluxo de WhatsApp após inserir o número correto.
