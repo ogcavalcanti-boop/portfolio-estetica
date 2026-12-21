@@ -76,3 +76,39 @@ Definir o fluxo de desenvolvimento:
 
 ## 10. Próximo passo
 Confirmar o fluxo de desenvolvimento e, em seguida, iniciar a configuração técnica do projeto. Atualizar este log após cada etapa relevante, distinguindo sempre planejamento, execução e validação.
+
+
+## 11. Implementação inicial — 2026-12-21
+### Arquivos criados no GitHub
+- `package.json`: dependências e scripts do projeto.
+- `index.html`: documento inicial, idioma pt-BR, metadados e fontes.
+- `vite.config.ts`: configuração do Vite.
+- `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json`: configuração TypeScript.
+- `tailwind.config.js` e `postcss.config.js`: configuração do Tailwind CSS.
+- `src/main.tsx`: ponto de entrada React.
+- `src/data/site.ts`: conteúdo centralizado e editável (marca, textos, contatos, serviços e imagens).
+- `src/App.tsx`: primeira versão das seções One Page, menu responsivo e chamadas de agendamento.
+- `src/index.css`: estilos globais, componentes visuais e responsividade.
+- `README.md`: instruções de instalação, build e futura publicação.
+
+### O que a primeira versão contém
+- Hero com chamada para agendamento.
+- Sobre a profissional.
+- Cards de procedimentos.
+- Seção de experiência/diferenciais.
+- Galeria demonstrativa.
+- Área de depoimento explicitamente identificada como texto demonstrativo.
+- Contato/WhatsApp e rodapé.
+- Layout adaptável a telas pequenas e grandes.
+
+### Estado real da validação
+- Arquivos enviados ao repositório pela API do GitHub e commits confirmados.
+- Ainda não foi executado `npm install` nem `npm run build`; portanto, compilação e aparência visual ainda não foram verificadas em navegador.
+- O número de WhatsApp está vazio; o botão abre uma conversa genérica até recebermos o contato correto.
+- Textos, fotos, serviços e paleta são provisórios. Não publicar como versão final antes de substituir e validar esses dados.
+
+### Próximas etapas
+1. Revisar os arquivos criados e corrigir eventuais problemas estáticos.
+2. Definir a forma de visualizar/testar o site sem VS Code (por exemplo, GitHub Codespaces ou deploy de prévia).
+3. Configurar Cloudflare Pages quando houver autorização/necessidade de publicação.
+4. Coletar identidade visual, nome, serviços e contatos reais para personalização.
